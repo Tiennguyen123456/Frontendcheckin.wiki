@@ -10,6 +10,9 @@
 ## 4.2 Accounts
 ## 4.3 Roles
 ## 4.4 Permission
+# 5 Setting
+## 5.1 Languages
+## 5.2 Configurations
 
 
 
