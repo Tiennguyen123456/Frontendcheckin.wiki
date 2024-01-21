@@ -5,7 +5,11 @@
 ## 3.2 Campaigns
 ## 3.3 Data
 ## Report
-# 2. Administrator
+# 4. Administrator
+## 4.1 Companies
+## 4.2 Accounts
+## 4.3 Roles
+## 4.4 Permission
 
 
 
