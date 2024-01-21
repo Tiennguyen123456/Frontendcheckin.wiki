@@ -1,11 +1,11 @@
 # 1. Đăng nhập
 # 2. Dashboard
 # 3. Activity
-## Event
-## Campaigns
-## Data
+## 3.1 Event
+## 3.2 Campaigns
+## 3.3 Data
 ## Report
-# Administrator
+# 2. Administrator
 
 
 
